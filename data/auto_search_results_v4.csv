@@ -1,0 +1,21 @@
+company,url,vat_found,vat_page,town_match
+AGENT SHIELD LTD,https://mywycombe.com/,,,True
+AMCS TECHNOLOGIES (UK),https://amcs.fr/en/network,,,True
+ANOMALOUS TRADING (UK) LTD,https://anomalous.co.uk/home,,,False
+AMBERVERB LTD,https://www.mingalondon.com/,,,True
+ADVERITATE,https://manchesternews.com/adveritate/,,,True
+ALDALE HOLDINGS LIMITED,https://www.mingalondon.com/,,,True
+AMLGS INVESTMENTS LTD,https://www.dnb.com/business-directory/company-profiles.amlgs_investments_ltd.b97d5fae20d2c44f3ac5dfd09103e32b.html,,,False
+AP CLEANS LTD,https://opengovuk.com/company/16489135,,,True
+ALGAE WEED CONTROL LIMITED,https://www.algaeweedcontrol.com/,,,False
+ALTERNATIVE FACTS RECORDS LIMITED,https://www.youtube.com/watch?v=mMyHOK5-zbY,,,True
+AUTONOME SCIENCE AND HEALTH LIMITED,https://autonome.as.me/,,,True
+ASORA GROUP LTD,https://astraeoratio.plaync.com/,,,False
+B. GASKELL (FOOTWEAR) LIMITED,https://www.keenfootwear.com/,,,False
+ASHOUR LIVING LTD,,"ERROR: HTTPSConnectionPool(host='www.bizdb.co.uk', port=443): Max retries exceeded with url: /company/ashour-living-ltd-15184826/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.bizdb.co.uk', port=443) at 0x1f44de0e210>, 'Connection to www.bizdb.co.uk timed out. (connect timeout=10)'))",,
+ARK BUSINESS CONSULTING LTD,https://business.revolut.com/signin,,,False
+ARENA FOR SELF REALIZATION LTD,https://stanmorephysics.com/,,,True
+AWAKE DELIVERIES LTD,https://trafalgartickets.com/swindon-theatres/en-GB,,,True
+BALDWIN PROPERTIES LLP,https://baldwinco.com/,,,False
+AVONGLEN LIMITED,https://www.avonglen.com/?cookies=reject,GB 822 5809 29,https://www.avonglen.com/?cookies=reject,True
+APUKS ESTATE AGENTS LIMITED,https://apuks.co.uk/single-location/llangollen/,,,True
